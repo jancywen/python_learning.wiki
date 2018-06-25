@@ -18,3 +18,5 @@ np.random.permutation()
     >>Y = np.array([[1,1,1,1,0,0,0,0,0,0]])
     >>Y_new = Y[:, permutation]
     array([[0, 1, 0, 0, 0, 0, 0, 1, 1, 1]])
+
+设置 seed 以确保每次运行时结果都一样
