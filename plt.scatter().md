@@ -11,3 +11,5 @@
 # 3、颜色参数c:
     b--blue  c--cyan  g--green  k--black
     m--magenta  r--red w--white  y--yellow
+
+demo参考：[plt_scatter.py](https://github.com/jancywen/python_learning/blob/master/introduction/plt/plt_scatter.py)
