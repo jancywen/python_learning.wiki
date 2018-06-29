@@ -1,9 +1,10 @@
 绘制等高线
 
 `plt.contour()`：只画线，不填充颜色
+
 `plt.contourf()`:只填充颜色，不画线
 
-import numpy as np
+    import numpy as np
     import matplotlib.pyplot as plt
     
     # 定义等高线高度函数
